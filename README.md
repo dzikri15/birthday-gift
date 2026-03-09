@@ -69,13 +69,13 @@ npx http-server
 
 2. **Replace the Music**
    - Navigate to the `music/` folder
-   - Replace `zahra.mp3` with your own music file
-   - **OR** rename your music file to `zahra.mp3`
+   - Replace `rerei.mp3` with your own music file
+   - **OR** rename your music file to `rerei.mp3`
 
 3. **Update the HTML (if using different filename)**
    - Open `index.html`
-   - Find line 188: `<source src="./music/zahra.mp3" type="audio/mpeg">`
-   - Change `zahra.mp3` to your music filename
+   - Find line 188: `<source src="./music/rerei.mp3" type="audio/mpeg">`
+   - Chanfilename rerei.mp3 to your music filename
 
 ## 🎨 Customization
 
@@ -99,7 +99,6 @@ Edit `lang.js` to change the text content:
 ```javascript
 const translations = {
     en: { /* English messages */ },
-    vi: { /* Vietnamese messages */ }
 }
 ```
 
@@ -131,7 +130,7 @@ gs-birthday-site/
 │   └── full.png              # Fullscreen icon
 │
 └── 📁 music/
-    └── zahra.mp3             # Background music
+    └── rerei.mp3             # Background music
 ```
 
 ## 🌐 Deployment
@@ -186,8 +185,6 @@ If you want to enable browser developer tools:
 - The site works best with 10-20 photos in the book
 
 ## 📝 Credits
-
-- Original Template: [@iamtritoan](https://www.tiktok.com/@iamtritoan)
 - Customized for: GS Birthday Site
 - Music: Custom birthday music
 
